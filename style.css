@@ -1,0 +1,530 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050014;
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.logo span{
+color:#8b3dff;
+}
+
+nav{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.active{
+color:#8b3dff;
+border-bottom:3px solid #8b3dff;
+padding-bottom:5px;
+}
+
+.icons{
+display:flex;
+gap:20px;
+}
+
+.icons i{
+font-size:22px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:1.5px 8%;
+min-height:90vh;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.left{
+flex:1;
+min-width:300px;
+}
+
+.left h3{
+font-size:35px;
+}
+
+.left h1{
+font-size:90px;
+font-weight:bold;
+line-height:1.1;
+}
+
+.left h1 span{
+color:#8b3dff;
+}
+
+.left h2{
+font-size:35px;
+color:#8b3dff;
+margin:15px 0;
+}
+
+.left p{
+font-size:20px;
+line-height:1.8;
+color:#ccc;
+max-width:650px;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.purple{
+background:#8b3dff;
+color:white;
+}
+
+.social{
+margin-top:30px;
+display:flex;
+gap:20px;
+}
+
+.social i{
+font-size:28px;
+cursor:pointer;
+}
+
+/* IMAGE */
+
+.right{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+min-width:300px;
+}
+
+.glow{
+width:450px;
+height:450px;
+background:#8b3dff;
+border-radius:50%;
+filter:blur(130px);
+position:absolute;
+z-index:-1;
+}
+
+.right img{
+width:100%;
+max-width:550px;
+height:auto;
+object-fit:contain;
+}
+
+/* TABLET */
+
+@media(max-width:992px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.left h1{
+font-size:65px;
+}
+
+.left h2{
+font-size:28px;
+}
+
+.left p{
+font-size:18px;
+margin:auto;
+}
+
+.buttons,
+.social{
+justify-content:center;
+}
+
+.right img{
+max-width:400px;
+}
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+header{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+
+nav{
+justify-content:center;
+}
+
+.left h1{
+font-size:45px;
+}
+
+.left h2{
+font-size:22px;
+}
+
+.left h3{
+font-size:24px;
+}
+
+.left p{
+font-size:16px;
+}
+
+button{
+width:100%;
+}
+
+.right img{
+max-width:280px;
+}
+
+.glow{
+width:250px;
+height:250px;
+}
+}
+.about{
+background:#050014;
+min-height:100vh;
+padding:60px 8%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.about-box{
+width:100%;
+max-width:1200px;
+padding:50px;
+background:#090018;
+border-radius:20px;
+box-shadow:0 0 20px rgba(139,61,255,.15);
+}
+
+.about-box h1{
+text-align:center;
+font-size:45px;
+}
+
+.about-box h1 span{
+color:#8b3dff;
+}
+
+.underline{
+width:90px;
+height:4px;
+background:#8b3dff;
+margin:15px auto 40px;
+border-radius:5px;
+}
+
+.about-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.about-img{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.about-img img{
+width:100%;
+max-width:350px;
+border-radius:15px;
+object-fit:cover;
+}
+
+.about-text{
+flex:1;
+min-width:300px;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.8;
+color:#ddd;
+margin-bottom:20px;
+}
+
+.info p{
+margin:14px 0;
+font-size:18px;
+}
+
+.info i{
+color:#8b3dff;
+width:30px;
+}
+
+.resume-btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 30px;
+background:#8b3dff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+transition:.3s;
+}
+
+.resume-btn:hover{
+transform:scale(1.05);
+}
+
+/* TABLET */
+
+@media(max-width:992px){
+
+.about-content{
+flex-direction:column;
+text-align:center;
+}
+
+.about-img img{
+max-width:280px;
+}
+
+.about-box h1{
+font-size:35px;
+}
+
+.about-text{
+width:100%;
+}
+
+.info{
+text-align:left;
+display:inline-block;
+}
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.about{
+padding:30px 5%;
+}
+
+.about-box{
+padding:25px;
+}
+
+.about-box h1{
+font-size:28px;
+}
+
+.about-text p{
+font-size:16px;
+}
+
+.info p{
+font-size:16px;
+}
+
+.resume-btn{
+width:100%;
+text-align:center;
+padding:14px;
+}
+
+.about-img img{
+max-width:220px;
+}
+}
+.resume-btn{
+display:inline-block;
+padding:15px 35px;
+background:#8b3dff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+margin-top:20px;
+transition:.3s;
+}
+
+.resume-btn:hover{
+transform:scale(1.05);
+background:#6f2bdb;
+}
+
+.skills{
+background:#050014;
+min-height:100vh;
+padding:70px 8%;
+color:white;
+}
+
+.skills h1{
+text-align:center;
+font-size:42px;
+}
+
+.underline{
+width:80px;
+height:4px;
+background:#8b3dff;
+margin:12px auto 50px;
+}
+
+.skills-container{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:35px;
+}
+
+.skill{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.skill i{
+font-size:35px;
+color:#8b3dff;
+}
+
+.skill span{
+font-size:20px;
+font-weight:bold;
+}
+
+.skill b{
+align-self:flex-end;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar div{
+height:100%;
+background:#8b3dff;
+border-radius:20px;
+}
+
+.html{color:#ff5722;}
+.css{color:#2196f3;}
+.js{color:#ffd600;}
+.php{color:#777bb3;}
+.mysql{color:#00acc1;}
+.git{color:#ff5722;}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.skills-container{
+grid-template-columns:1fr;
+}
+
+.skills h1{
+font-size:32px;
+}
+
+.skill span{
+font-size:18px;
+}
+}
+footer{
+    width:100%;
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px 15px;
+    font-size:16px;
+    font-family:Arial, sans-serif;
+    position:relative;
+    bottom:0;
+}
+
+footer p{
+    margin:10;
+    line-height:1;
+    word-wrap:break-word;
+}
+
+/* Tablet */
+@media (max-width:768px){
+    footer{
+        padding:18px 12px;
+        font-size:14px;
+    }
+}
+
+/* Mobile */
+@media (max-width:480px){
+    footer{
+        padding:15px 10px;
+        font-size:12px;
+    }
+
+    footer p{
+        line-height:5;
+    }
+}
